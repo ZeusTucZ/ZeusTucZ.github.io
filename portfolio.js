@@ -35,7 +35,10 @@ document.addEventListener("keydown", (e) => {
     menu.focus();
   }
 });
-theme.setAttribute("aria-pressed", document.documentElement.classList.contains("night"));
+theme.setAttribute(
+  "aria-pressed",
+  document.documentElement.classList.contains("night"),
+);
 theme.onclick = () => {
   const dark = document.documentElement.classList.toggle("night");
   theme.setAttribute("aria-pressed", dark);
@@ -59,7 +62,9 @@ const views = document.querySelectorAll("[data-view]");
 views.forEach(
   (button) =>
     (button.onclick = () => {
-      views.forEach((other) => other.setAttribute("aria-pressed", button === other));
+      views.forEach((other) =>
+        other.setAttribute("aria-pressed", button === other),
+      );
       const all = button.dataset.view === "all";
       $("#work").classList.toggle("show-all", all);
       reveal(all ? $(".index") : $(".features"));
@@ -94,7 +99,8 @@ function project() {
 }
 document.addEventListener("click", (event) => {
   const link = event.target.closest('a[href^="#project-"]');
-  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+    return;
   event.preventDefault();
   trigger = link;
   history.pushState({ study: true }, "", link.hash);
@@ -135,17 +141,60 @@ async function copy(text, output) {
     window.prompt("Copy this text", text);
   }
 }
-$(".mail button").onclick = () => copy($(".mail a").textContent, $(".mail span"));
+$(".mail button").onclick = () =>
+  copy($(".mail a").textContent, $(".mail span"));
 $("#share").onclick = () => copy(location.href, $("#share span"));
 
 const craft = $(".craft");
-if (!navigator.connection?.saveData) {
+const aircraftCanvas = craft.querySelector("canvas");
+function useStills() {
+  const img = craft.querySelector("img");
+  const toggle = craft.querySelector("[data-explode]");
+  craft.classList.remove("active");
+  aircraftCanvas.hidden = true;
+  // Share the same controls and geometry, without a rendering loop.
+  const controls = craft.querySelector(".model-controls");
+  controls.replaceChildren(toggle);
+  controls.style.visibility = "visible";
+  let exploded = false;
+  const change = () => {
+    toggle.setAttribute("aria-pressed", exploded);
+    toggle.querySelector("span").textContent = exploded
+      ? "Assemble"
+      : "Explode";
+    img.src = exploded ? "assets/exploded.webp" : "assets/flight.webp";
+    img.alt = exploded
+      ? "Separated rotors, cover, flight controller, frame and camera"
+      : "Orange concept quadcopter with a suspended camera";
+    reveal(img);
+  };
+  toggle.onclick = () => {
+    exploded = !exploded;
+    change();
+  };
+  if (toggle.getAttribute("aria-pressed") === "true") change();
+}
+if (navigator.connection?.saveData) useStills();
+else {
   const load = new IntersectionObserver((entries) => {
     if (!entries.some((e) => e.isIntersecting)) return;
     load.disconnect();
+    if (
+      !aircraftCanvas.getContext("webgl2", {
+        alpha: true,
+        antialias: true,
+        powerPreference: "low-power",
+      })
+    ) {
+      useStills();
+      return;
+    }
+    aircraftCanvas.addEventListener("webglcontextlost", useStills, {
+      once: true,
+    });
     import("./aircraft.js?v=flight1")
       .then(({ mount }) => mount(craft))
-      .catch(() => craft.classList.remove("active"));
+      .catch(useStills);
   });
   load.observe(craft);
 }
