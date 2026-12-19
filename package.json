@@ -1,0 +1,6 @@
+{
+  "private": true, "type": "module",
+  "scripts": { "build": "esbuild src/aircraft.js --bundle --minify --format=esm --outfile=aircraft.js" },
+  "dependencies": {"three":"0.174.0"},
+  "devDependencies": {"esbuild":"0.25.1"}
+}

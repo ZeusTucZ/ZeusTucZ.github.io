@@ -1,233 +1,1596 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Lorenzo Orrante — Software & AI</title>
-  <meta name="description" content="Lorenzo Orrante, Computer Science student at Tecnológico de Monterrey. Real-time systems, computer vision and local AI: race-car telemetry, autonomous drones, LLM agent evaluation.">
-  <meta name="author" content="Lorenzo Orrante">
-  <meta name="theme-color" content="#f9f9f6">
-  <link rel="canonical" href="https://zeustucz.github.io/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-
-  <!-- How the link looks when shared on LinkedIn, WhatsApp, Slack, etc. -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://zeustucz.github.io/">
-  <meta property="og:title" content="Lorenzo Orrante — Software & AI">
-  <meta property="og:description" content="Real-time systems, computer vision and local AI. Projects, experience, certifications and awards.">
-  <meta property="og:image" content="https://zeustucz.github.io/assets/preview.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Lorenzo Orrante",
-    "url": "https://zeustucz.github.io/",
-    "jobTitle": "Computer Science student",
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tecnológico de Monterrey" },
-    "sameAs": ["https://github.com/ZeusTucZ", "https://www.linkedin.com/in/lorenzo-orrante-rom%C3%A1n-75b146359/"]
-  }
-  </script>
-
-  
-  <link rel="preload" href="assets/700Bold.woff" as="font" type="font/woff" crossorigin>
-  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('night')}catch{}</script>
-  <link rel="stylesheet" href="portfolio.css">
-  <script defer src="portfolio.js"></script>
-</head>
-<body id="top">
-<a class="skip" href="#work">Skip to projects</a>
-<header><div class="wrap nav">
-  <a href="#top" class="logo" aria-label="Lorenzo Orrante, home">LO<span>.</span></a>
-  <nav aria-label="Main" id="nav"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-  <div class="actions">
-    <button id="theme" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg></button>
-    <a href="/assets/resume.pdf?v=d056efa8e656" target="_blank" class="resume" rel="noopener">Résumé <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
-    <button aria-controls="nav" aria-expanded="false" id="menu" aria-label="Toggle navigation"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 7h18M3 17h18"/></svg></button>
-  </div>
-</div></header>
-<main class="wrap">
-<section class="hero" aria-label="Introduction">
- <div class="bio">
-  <div class="mono status"><i></i> Open to internships · Fall 2027</div>
-  <h1>Lorenzo<br>Orrante<span>.</span></h1>
-  <p>Computer Science student at <strong>Tecnológico de Monterrey</strong>. I build local AI tools, vision-guided drones and real-time telemetry systems.</p>
-  <div class="actions hero-actions">
-    <a class="primary" href="#work">Explore projects <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
-    <a href="https://github.com/ZeusTucZ" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.57.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a11 11 0 015.75 0c2.2-1.48 3.16-1.17 3.16-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0012 .7Z"/></svg></a>
-    <a href="https://www.linkedin.com/in/lorenzo-orrante-rom%C3%A1n-75b146359/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 2h18a1 1 0 011 1v18a1 1 0 01-1 1H3a1 1 0 01-1-1V3a1 1 0 011-1M5 9h3v10H5zM6.5 4.5a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4M10 9v10h3v-5c0-3 3.5-3 3.5 0v5h3v-6q0-4.3-3.6-4.3-2 0-3 1.6V9z"/></svg></a>
-    <a href="mailto:lorenzo.orrante@icloud.com" aria-label="Email Lorenzo" title="Email Lorenzo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M2 5h20v14H2zM2 6l10 8L22 6"/></svg></a>
-  </div>
- </div>
- <div class="showcase" role="region" aria-label="Illustrated project gallery" aria-roledescription="carousel">
-  <div class="draft">
-   <b></b><b></b><b></b><b></b>
-   <a id="illustration" href="#project-autonomous-drone-navigation" aria-label="View autonomous drone navigation"><img fetchpriority="high" src="assets/drone.webp" alt="Ink drawing of a quadcopter with a forward-facing camera"></a>
-  </div>
-  <div class="controls">
-   <button aria-label="Previous illustration" id="prev"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
-   <a id="caption" href="#project-autonomous-drone-navigation" aria-live="polite"><span class="mono">Fig. 01</span> Drone navigation <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-   <button aria-label="Next illustration" id="next"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
-  </div>
- </div>
-</section>
-<section id="work">
- <div class="section-head"><h2>Selected projects<sup>08</sup></h2>
- <div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">AI</button><button aria-pressed="false">Robotics</button><button aria-pressed="false">Systems</button><button aria-pressed="false">Apps</button></div></div>
- <div id="grid">
- <article class="card signal" data-group="Systems">
-  <a href="#project-adaptive-traffic-signals" class="panel" aria-label="View Adaptive Traffic Signals" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/signal.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-adaptive-traffic-signals">Adaptive Traffic Signals <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>Can smarter signals shorten the wait at a Monterrey intersection? We tested three timing policies with 5,783 recorded arrivals.</p><div class="tags"><span>Python</span><span>NumPy</span><span>JavaScript</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://zeustucz.github.io/adaptive-traffic-signal-optimization/">Live demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card pitch" data-group="AI">
-  <a href="#project-shark-tank" class="panel" aria-label="View Shark Tank Simulator" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/pitch.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-shark-tank">Shark Tank Simulator <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>Pitch a startup to three AI investors. Answer their questions, negotiate a deal and decide which offers to accept.</p><div class="tags"><span>Unity</span><span>C#</span><span>FastAPI</span><span>Azure OpenAI</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/shark-tank-multiagent#demo">Watch demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/shark-tank-multiagent">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card donor" data-group="Apps">
-  <a href="#project-caritas" class="panel" aria-label="View Cáritas de Monterrey" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/donor.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-caritas">Cáritas de Monterrey <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>Two iOS apps connect fundraising staff, phone operators and collectors from the first donor call to the pickup.</p><div class="tags"><span>SwiftUI</span><span>Flask</span><span>SQL Server</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/IOS-Project-Caritas#demo">Watch demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/IOS-Project-Caritas">iPad + API <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/Caritas-Telefonista-Recolector">iPhone <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card drone" data-group="Robotics">
-  <a href="#project-autonomous-drone-navigation" class="panel" aria-label="View Drone Navigation" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/drone.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-autonomous-drone-navigation">Drone Navigation <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>A DJI Tello aligns with a one-meter gate using its onboard camera and a Python feedback loop.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>djitellopy</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/reto-tello-gates">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card eval" data-group="AI">
-  <a href="#project-agent-eval" class="panel" aria-label="View agent-eval" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/eval.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-agent-eval">agent-eval <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>A test harness that checks whether AI agents use the right tools and tracks latency, cost and retries.</p><div class="tags"><span>Python</span><span>SQLite</span><span>Gemini</span><span>Groq</span><span>Ollama</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/agent-eval">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card elyos" data-group="Systems">
-  <a href="#project-vehicle-telemetry-dashboard" class="panel" aria-label="View Race Car Telemetry" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/elyos.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-vehicle-telemetry-dashboard">Race Car Telemetry <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>A live dashboard streams race car measurements to the track team with less than 50 ms of latency.</p><div class="tags"><span>React</span><span>Express.js</span><span>PostgreSQL</span><span>Socket.io</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="assets/projects/telemetry-dashboard.jpg">Dashboard image <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card lux" data-group="AI Apps">
-  <a href="#project-lux-local-ai-meeting-assistant" class="panel" aria-label="View Lux Meeting Assistant" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/lux.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-lux-local-ai-meeting-assistant">Lux Meeting Assistant <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>Transcribe a meeting, explore a mind map and ask questions about the recording on your own machine.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>Ollama</span><span>Whisper</span><span>ChromaDB</span><span>React</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/Guadalahacks-2026">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <article class="card mirror" data-group="AI Systems">
-  <a href="#project-smart-mirror" class="panel" aria-label="View Smart Mirror" tabindex="-1"><img loading="lazy" width="960" height="640" src="assets/mirror.webp" alt=""></a>
-  <div class="info"><h3><a href="#project-smart-mirror">Smart Mirror <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></h3>
-  <p>A voice-controlled mirror recognizes faces locally. It won first place for physical prototypes at Expo Ingenierías.</p><div class="tags"><span>Python</span><span>JavaScript</span><span>MongoDB</span></div></div>
-  <div class="links"><a target="_blank" rel="noopener" href="https://github.com/danihdz11/Smart-Mirror">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </article>
- <a class="more" href="https://github.com/ZeusTucZ?tab=repositories" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.57.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a11 11 0 015.75 0c2.2-1.48 3.16-1.17 3.16-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0012 .7Z"/></svg> <strong>More on GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></strong><span>Explore all my public repositories</span></a>
- </div>
-</section>
-<section id="experience" class="split">
- <h2>Experience</h2>
- <div>
-  <article><div class="mono">Sep 2026 — Present · Monterrey</div>
-  <h3>VantTec Autonomous Systems</h3>
-  <p>I work on vision-guided flight. I built a Python control loop that finds a one-meter gate in the drone’s camera feed and corrects its heading as it approaches.</p>
-  <a class="line" href="#project-autonomous-drone-navigation">Explore drone navigation <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></article>
-  <article><div class="mono">Aug 2025 — Jun 2026 · Guadalajara</div>
-  <h3>Elyos Racing Team</h3>
-  <p>I led race strategy for Shell Eco-marathon Americas. I modeled the car’s energy use in Python and tested lap strategies with the mechanical and electronics teams. We improved energy efficiency by 11%.</p>
-  <a class="line" href="#project-vehicle-telemetry-dashboard">Explore race telemetry <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></article>
- </div>
-</section>
-<section id="about" class="split">
- <h2>About me</h2>
- <div><div class="mono">Monterrey, Mexico</div>
- <h3>Tecnológico de Monterrey</h3>
- <p>B.S. in Computer Science and Technologies<br>Expected June 2028 · GPA 3.75 / 4.00</p>
- <p>I like working on problems where I can watch the software make a decision. Did the drone turn too early? Did the traffic controller leave a lane waiting? I build simulations, tests and dashboards to find out.</p>
- <dl id="skills"><dt>Programming</dt><dd>Python, C++, JavaScript / TypeScript, MATLAB</dd><dt>Software engineering</dt><dd>Object-oriented programming, Data structures & algorithms, REST APIs, Full-stack development, FastAPI, Express.js, React</dd><dt>AI & computer vision</dt><dd>OpenCV, Ollama, ChromaDB, Whisper</dd><dt>Systems & infrastructure</dt><dd>Linux, Cloud deployment, WebSockets, PostgreSQL, MongoDB</dd><dt>Testing & validation</dt><dd>Debugging, Automated validation, API testing, Git, GitHub</dd></dl>
- <h3 id="credentials">Awards &amp; certifications</h3>
- <div class="creds"><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1Uo6PxW_tF16aJmc5TvvSlPt9WQb-I_m7/view?usp=sharing"><span>1st place, Physical Prototype category</span><small>Expo Ingenierías</small> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1KhPYm1C0T-40S-9WdeZvzZkT_pG76oo2/view?usp=sharing"><span>6th place, Shell Eco-marathon Americas</span><small>Shell Eco-marathon</small> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/108MJNYTEdnUXAzgJKHvCWzTOx-4BJ33V/view?usp=sharing"><span>OCI Foundations Associate</span><small>Oracle</small> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1NszRxV8fscqQDoagyQuRi-gxA6I3L1x_/view?usp=sharing"><span>OCI AI Foundations Associate</span><small>Oracle</small> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://www.udemy.com/certificate/UC-e7d39414-74b3-46c6-b8b1-64b29e95e29d/"><span>Data Structures</span><small>Zero To Mastery · Udemy</small> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </div>
-</section>
-<section id="contact" class="split">
- <h2>Get in touch<span>.</span></h2>
- <div>
-  <div class="email"><a href="mailto:lorenzo.orrante@icloud.com">lorenzo.orrante@icloud.com</a><button id="copy" aria-label="Copy email address" title="Copy email address"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M8 8h12v13H8zM4 16V3h12"/></svg></button><small role="status"></small></div>
-  <div class="social"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/lorenzo-orrante-rom%C3%A1n-75b146359/">LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="/assets/resume.pdf?v=d056efa8e656" download="Lorenzo-Orrante.pdf">Download résumé <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div>
- </div>
-</section>
-<footer><span>© 2026 Lorenzo Orrante</span><a href="#top">Back to top ↑</a></footer>
-</main>
-<dialog aria-labelledby="title"><div class="bar"><button id="share"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M8 8h12v13H8zM4 16V3h12"/></svg> Copy link</button><button id="close" aria-label="Close project"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><div id="detail"></div></dialog>
-
-<template id="project-adaptive-traffic-signals">
- <div class="mono">Dec 2026 · Team project</div><h2 id="title">Adaptive Traffic Signals</h2>
- <p>Can smarter signals shorten the wait at a Monterrey intersection? We tested three timing policies with 5,783 recorded arrivals.</p><div class="links"><a target="_blank" rel="noopener" href="https://zeustucz.github.io/adaptive-traffic-signal-optimization/">Live demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization/blob/main/data/benchmarks.csv">Benchmark data <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel signal"><img loading="lazy" width="960" height="640" src="assets/signal.webp" alt=""></div>
- <div class="tags"><span>Python</span><span>NumPy</span><span>JavaScript</span></div>
- <h3>How it works</h3><p>We split 84 seconds of green time across four phases. A fixed schedule favored morning traffic. A greedy algorithm reassigned time in proportion to demand, while hill climbing moved one second at a time between phases.</p>
- <h3>Results</h3><p>Average simulated wait fell from 103.75 to 41.09 seconds per arrival when the controller knew demand in advance. Using the previous 15 minutes instead raised it to 78.32 seconds. No traffic lights were changed in the field.</p><div class="chart"><label for="period">Simulated wait per arrival</label>
-  <select id="period"><option>All peak hours</option><option>Morning</option><option>Midday</option><option>Afternoon</option></select>
-  <div id="bars" aria-live="polite"></div></div>
-</template>
-<template id="project-shark-tank">
- <div class="mono">Dec 2026 · Project lead</div><h2 id="title">Shark Tank Simulator</h2>
- <p>Pitch a startup to three AI investors. Answer their questions, negotiate a deal and decide which offers to accept.</p><div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/shark-tank-multiagent#demo">Watch demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/shark-tank-multiagent">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/shark-tank-multiagent#system-architecture">Architecture <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel pitch"><img loading="lazy" width="960" height="640" src="assets/pitch.webp" alt=""></div>
- <div class="tags"><span>Unity</span><span>C#</span><span>FastAPI</span><span>Azure OpenAI</span></div>
- <h3>How it works</h3><p>I led Tokens de Neil, the student team behind this Endava challenge. We connected a Unity studio to a FastAPI service. Three agents examine the finances, technology and market. A fourth helps the founder draft replies.</p>
- <h3>Results</h3><p>The walkthrough follows the same pitch to two endings. One negotiation falls through. In the other, a counteroffer leads to a deal.</p>
-</template>
-<template id="project-caritas">
- <div class="mono">Sep – Oct 2026 · iOS & API developer</div><h2 id="title">Cáritas de Monterrey</h2>
- <p>Two iOS apps connect fundraising staff, phone operators and collectors from the first donor call to the pickup.</p><div class="links"><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/IOS-Project-Caritas#demo">Watch demo <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/IOS-Project-Caritas">iPad + API <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/Caritas-Telefonista-Recolector">iPhone <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/CaritasProject/IOS-Project-Caritas#system-architecture">Architecture <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel donor"><img loading="lazy" width="960" height="640" src="assets/donor.webp" alt=""></div>
- <div class="tags"><span>SwiftUI</span><span>Flask</span><span>SQL Server</span></div>
- <h3>How it works</h3><p>I built donor search, filters and history views for iPad and worked on the iPhone call form. Both apps use a shared Flask API. I helped implement the SQL endpoints, input checks and transaction rollback for recording commitments.</p>
- <h3>Results</h3><p>The academic prototype lets staff review previous calls, log a pledge and schedule a collection. The 30-second walkthrough uses fictional donor records.</p>
-</template>
-<template id="project-autonomous-drone-navigation">
- <div class="mono">Sep 2026 · VantTec</div><h2 id="title">Drone Navigation</h2>
- <p>A DJI Tello aligns with a one-meter gate using its onboard camera and a Python feedback loop.</p><div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/reto-tello-gates">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel drone"><img loading="lazy" width="960" height="640" src="assets/drone.webp" alt=""></div>
- <div class="tags"><span>Python</span><span>OpenCV</span><span>djitellopy</span></div>
- <h3>How it works</h3><p>A Python prototype that combines HSV color segmentation, geometric filters, a proportional controller and a state machine. It turns camera-frame error into movement commands during takeoff, traversal and landing, and a flight guard supervises the commands sent to the drone.</p>
- <h3>Results</h3><p>Runs on a live Tello, a webcam or a video file, so the vision logic can be tested without flying. Automated tests cover capture, takeoff and failure cases with simulated hardware.</p>
-</template>
-<template id="project-agent-eval">
- <div class="mono">Oct 2026 · Solo project</div><h2 id="title">agent-eval</h2>
- <p>A test harness that checks whether AI agents use the right tools and tracks latency, cost and retries.</p><div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/agent-eval">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel eval"><img loading="lazy" width="960" height="640" src="assets/eval.webp" alt=""></div>
- <div class="tags"><span>Python</span><span>SQLite</span><span>Gemini</span><span>Groq</span><span>Ollama</span></div>
- <h3>How it works</h3><p>A harness that runs an agent over a dataset many times and traces every LLM and tool call. Scorers are kept separate from trials, so they can be fixed and re-run without calling the model again. It adds retries with backoff, client-side rate limiting and a circuit breaker for daily quotas, and it works with a mock agent, Gemini, and OpenAI-compatible providers such as Groq or a local Ollama.</p>
- <h3>Results</h3><p>48/48 correct on the standard dataset with Groq, choosing the right tool every time. A harder dataset scored 89.1% and showed prompt injection succeeding 2 of 4 times. Inspecting real runs exposed a bug in my own scorer and mislabelled failures, both fixed.</p>
-</template>
-<template id="project-vehicle-telemetry-dashboard">
- <div class="mono">May 2025 – Apr 2026 · Full-stack developer</div><h2 id="title">Race Car Telemetry</h2>
- <p>A live dashboard streams race car measurements to the track team with less than 50 ms of latency.</p><div class="links"><a target="_blank" rel="noopener" href="assets/projects/telemetry-dashboard.jpg">Dashboard image <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel elyos"><img loading="lazy" width="960" height="640" src="assets/elyos.webp" alt=""></div>
- <div class="tags"><span>React</span><span>Express.js</span><span>PostgreSQL</span><span>Socket.io</span></div>
- <h3>How it works</h3><p>A real-time platform built with React, Express.js, PostgreSQL and WebSockets. Incoming telemetry is validated automatically and saved to the database, and a responsive React interface shows live metrics and historical data. The platform is deployed to the cloud.</p>
- <h3>Results</h3><p>Under 50 ms communication latency across 100 validated data points. Used for monitoring during track testing, helping spot abnormal or inconsistent system behavior. Faster inspection of vehicle performance during testing sessions.</p><img class="dashboard" src="assets/projects/telemetry-dashboard.jpg" alt="The Elyos telemetry dashboard">
-</template>
-<template id="project-lux-local-ai-meeting-assistant">
- <div class="mono">May 2026 · Developer</div><h2 id="title">Lux Meeting Assistant</h2>
- <p>Transcribe a meeting, explore a mind map and ask questions about the recording on your own machine.</p><div class="links"><a target="_blank" rel="noopener" href="https://github.com/ZeusTucZ/Guadalahacks-2026">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel lux"><img loading="lazy" width="960" height="640" src="assets/lux.webp" alt=""></div>
- <div class="tags"><span>Python</span><span>FastAPI</span><span>Ollama</span><span>Whisper</span><span>ChromaDB</span><span>React</span></div>
- <h3>How it works</h3><p>An end-to-end Python/FastAPI application that transcribes audio with Whisper and uses a local Ollama LLM for summaries, mind maps and chat. A RAG pipeline with ChromaDB retrieves only the relevant parts of the transcript. The React interface supports streaming responses, persistent chat history, timeline navigation and structured transcript access.</p>
- <h3>Results</h3><p>30% fewer input tokens by retrieving only relevant transcript context.</p>
-</template>
-<template id="project-smart-mirror">
- <div class="mono">Oct – Dec 2025 · Developer</div><h2 id="title">Smart Mirror</h2>
- <p>A voice-controlled mirror recognizes faces locally. It won first place for physical prototypes at Expo Ingenierías.</p><div class="links"><a target="_blank" rel="noopener" href="https://github.com/danihdz11/Smart-Mirror">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div class="panel mirror"><img loading="lazy" width="960" height="640" src="assets/mirror.webp" alt=""></div>
- <div class="tags"><span>Python</span><span>JavaScript</span><span>MongoDB</span></div>
- <h3>How it works</h3><p>Facial recognition with on-device inference, designed around Privacy by Design so biometric data never leaves the local network. Voice commands make it hands-free.</p>
- <h3>Results</h3><p>1st place, Physical Prototype category, Expo Ingenierías, against 12+ engineering teams.</p>
-</template>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lorenzo Orrante — Software, AI & Robotics</title>
+    <meta
+      name="description"
+      content="Computer science student in Monterrey and incoming AI Engineer Intern at Clarios. Explore eight projects in robotics, applied AI, simulation and real-time software."
+    />
+    <link rel="canonical" href="https://zeustucz.github.io/" />
+    <link rel="icon" href="assets/mark.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://zeustucz.github.io/" />
+    <meta property="og:title" content="Lorenzo Orrante — Software, AI & Robotics" />
+    <meta
+      property="og:description"
+      content="From autonomous drones to race telemetry. See the demos, code and results behind eight engineering projects."
+    />
+    <meta property="og:image" content="https://zeustucz.github.io/assets/flight-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Lorenzo Orrante",
+        "url": "https://zeustucz.github.io/",
+        "sameAs": ["https://github.com/ZeusTucZ", "https://www.linkedin.com/in/lorenzo-orrante/"],
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Tecnol\u00f3gico de Monterrey" }
+      }
+    </script>
+    <link rel="preload" as="image" href="assets/ridge.webp" />
+    <link rel="preload" href="assets/700Bold.woff" as="font" type="font/woff" crossorigin />
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") document.documentElement.className = "night";
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="portfolio.css?v=flight1" />
+    <script type="module" src="portfolio.js?v=flight1"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#work">Skip to projects</a>
+    <header>
+      <div class="wrap top">
+        <a href="#top" aria-label="Lorenzo Orrante home" class="logo"
+          ><svg viewBox="0 0 56 34" fill="none" aria-hidden="true">
+            <g transform="translate(8 2) skewX(-14)">
+              <path fill="currentColor" d="M0 0h8v22h11v8H0z" />
+              <rect x="22" y="4" width="18" height="22" rx="9" stroke="currentColor" stroke-width="8" />
+            </g>
+            <circle cx="51" cy="28" r="4" fill="#ff571d" /></svg
+        ></a>
+        <nav id="navigation" aria-label="Main">
+          <a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Dark mode" aria-pressed="false">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z" />
+            </svg>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0"
+              />
+            </svg></button
+          ><a class="pdf" href="/assets/resume.pdf?v=d056efa8e656" target="_blank" rel="noopener"
+            >Résumé
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M2 8h20M2 16h20" />
+            </svg>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 5l14 14M19 5 5 19" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <div class="wrap hero-inner">
+          <div class="intro">
+            <div class="available"><i></i>Open to internships · Fall 2027</div>
+            <h1>Lorenzo<br />Orrante<span>.</span></h1>
+            <p>
+              I build software for <strong>AI and robotics</strong>.<br />Computer science student at
+              Tecnológico de Monterrey and incoming AI Engineer Intern at Clarios.
+            </p>
+            <div class="actions">
+              <a class="cta" href="#work"
+                >Explore projects
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M12 3v18m-7-7 7 7 7-7" /></svg></a
+              ><a aria-label="GitHub" href="https://github.com/ZeusTucZ" target="_blank" rel="noopener"
+                ><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.57.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a11 11 0 015.75 0c2.2-1.48 3.16-1.17 3.16-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0012 .7Z"
+                  /></svg></a
+              ><a
+                aria-label="LinkedIn"
+                href="https://www.linkedin.com/in/lorenzo-orrante/"
+                target="_blank"
+                rel="noopener"
+                ><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    fill-rule="evenodd"
+                    d="M3 2h18a1 1 0 011 1v18a1 1 0 01-1 1H3a1 1 0 01-1-1V3a1 1 0 011-1M5 9h3v10H5zM6.5 4.5a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4M10 9v10h3v-5c0-3 3.5-3 3.5 0v5h3v-6q0-4.3-3.6-4.3-2 0-3 1.6V9z"
+                  /></svg></a
+              ><a aria-label="Email Lorenzo" href="mailto:lorenzo.orrante@icloud.com"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M2 5h20v14H2zM2 6l10 8L22 6" /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="craft">
+            <div class="viewport">
+              <img
+                fetchpriority="high"
+                src="assets/flight.webp"
+                width="1680"
+                height="1060"
+                alt="Orange concept quadcopter with a suspended camera"
+              />
+              <canvas
+                tabindex="-1"
+                role="img"
+                aria-label="Interactive concept quadcopter. Drag or use the arrow keys to rotate. Home resets the view."
+              ></canvas>
+            </div>
+            <div class="model-controls">
+              <small
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M4 15C-1 11 5 7 12 7s13 4 8 8M8 18h8m-3-3 3 3-3 3M12 3v8" />
+                </svg>
+                Drag to rotate</small
+              >
+              <button data-explode aria-pressed="false">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5" />
+                </svg>
+                <span>Explode</span>
+              </button>
+              <button data-play aria-label="Pause motion">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M8 5v14M16 5v14" />
+                </svg>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M6 4v16l14-8Z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="horizon">
+            <span
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M5 10a7 7 0 1 1 14 0q0 4-7 12-7-8-7-12M9.5 10a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0" />
+              </svg>
+              Monterrey, MX <time></time></span
+            ><a href="#project-autonomous-drone-navigation"
+              ><b>01</b> Drone navigation
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <section id="work">
+          <div class="section-title">
+            <h2>Selected work<span>.</span></h2>
+            <div class="toggle" aria-label="Project layout" role="group">
+              <button aria-pressed="true" data-view="featured">Featured</button
+              ><button aria-pressed="false" data-view="all">All projects (8)</button>
+            </div>
+          </div>
+          <div class="features">
+            <article class="feature">
+              <div class="lab signal" data-lab="signal"></div>
+              <div class="feature-text">
+                <div class="label">Algorithms</div>
+                <h3>
+                  <a href="#project-adaptive-traffic-signals"
+                    >Adaptive Traffic Signals
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg
+                  ></a>
+                </h3>
+                <p>
+                  At a busy intersection in Monterrey, how should four traffic lights share 84 seconds of
+                  green time? With demand known in advance, our greedy algorithm cut simulated wait by 60.4%
+                  across 5,783 recorded arrivals.
+                </p>
+                <ul class="tags">
+                  <li>Python</li>
+                  <li>NumPy</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="links">
+                  <a class="read" href="#project-adaptive-traffic-signals"
+                    >Case study
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M3 12h18m-7-7 7 7-7 7" /></svg></a
+                  ><a
+                    href="https://zeustucz.github.io/adaptive-traffic-signal-optimization/"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >Live demo
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg></a
+                  ><a
+                    href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="feature">
+              <div class="lab pitch" data-lab="pitch"></div>
+              <div class="feature-text">
+                <div class="label">Multi-agent AI</div>
+                <h3>
+                  <a href="#project-shark-tank"
+                    >Shark Tank Simulator
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg
+                  ></a>
+                </h3>
+                <p>
+                  Practice a startup pitch with three AI judges who can ask questions, negotiate and walk
+                  away. I led the five-person team that built this Unity simulation for Endava.
+                </p>
+                <ul class="tags">
+                  <li>Unity</li>
+                  <li>C#</li>
+                  <li>FastAPI</li>
+                  <li>Azure OpenAI</li>
+                </ul>
+                <div class="links">
+                  <a class="read" href="#project-shark-tank"
+                    >Case study
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M3 12h18m-7-7 7 7-7 7" /></svg></a
+                  ><a
+                    href="https://github.com/ZeusTucZ/shark-tank-multiagent#demo"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >Watch demo
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg></a
+                  ><a
+                    href="https://github.com/ZeusTucZ/shark-tank-multiagent"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >GitHub
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+            <article class="feature">
+              <div class="lab donor" data-lab="donor"></div>
+              <div class="feature-text">
+                <div class="label">Mobile & backend</div>
+                <h3>
+                  <a href="#project-caritas"
+                    >Cáritas de Monterrey
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg
+                  ></a>
+                </h3>
+                <p>
+                  Help fundraisers follow a donation from the first phone call to a scheduled pickup. I built
+                  the donor directory and call form, then wrote nine automated API tests.
+                </p>
+                <ul class="tags">
+                  <li>SwiftUI</li>
+                  <li>Flask</li>
+                  <li>SQL Server</li>
+                </ul>
+                <div class="links">
+                  <a class="read" href="#project-caritas"
+                    >Case study
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M3 12h18m-7-7 7 7-7 7" /></svg></a
+                  ><a
+                    href="https://github.com/CaritasProject/IOS-Project-Caritas#demo"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >Watch demo
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg></a
+                  ><a
+                    href="https://github.com/CaritasProject/IOS-Project-Caritas"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >iPad & API
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg></a
+                  ><a
+                    href="https://github.com/CaritasProject/Caritas-Telefonista-Recolector"
+                    class=""
+                    target="_blank"
+                    rel="noopener"
+                    >iPhone
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                    >
+                      <path d="M5 19 19 5M6 5h13v13" /></svg
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="index">
+            <h3>More projects</h3>
+            <article class="row duplicate">
+              <a href="#project-adaptive-traffic-signals"
+                ><small>01</small
+                ><img loading="lazy" alt="" src="assets/signal.webp" width="96" height="64" />
+                <h4>Adaptive Traffic Signals</h4>
+                <span>Algorithms</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row duplicate">
+              <a href="#project-shark-tank"
+                ><small>02</small><img loading="lazy" alt="" src="assets/pitch.webp" width="96" height="64" />
+                <h4>Shark Tank Simulator</h4>
+                <span>Multi-agent AI</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row duplicate">
+              <a href="#project-caritas"
+                ><small>03</small><img loading="lazy" alt="" src="assets/donor.webp" width="96" height="64" />
+                <h4>Cáritas de Monterrey</h4>
+                <span>Mobile & backend</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row">
+              <a href="#project-autonomous-drone-navigation"
+                ><small>04</small><img loading="lazy" alt="" src="assets/drone.webp" width="96" height="64" />
+                <h4>Autonomous Drone Navigation</h4>
+                <span>Robotics</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row">
+              <a href="#project-vehicle-telemetry-dashboard"
+                ><small>05</small><img loading="lazy" alt="" src="assets/elyos.webp" width="96" height="64" />
+                <h4>Elyos Racing</h4>
+                <span>Real-time systems</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row">
+              <a href="#project-lux-local-ai-meeting-assistant"
+                ><small>06</small><img loading="lazy" alt="" src="assets/lux.webp" width="96" height="64" />
+                <h4>Lux</h4>
+                <span>Local AI</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row">
+              <a href="#project-agent-eval"
+                ><small>07</small><img loading="lazy" alt="" src="assets/eval.webp" width="96" height="64" />
+                <h4>agent-eval</h4>
+                <span>AI evaluation</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+            <article class="row">
+              <a href="#project-smart-mirror"
+                ><small>08</small
+                ><img loading="lazy" alt="" src="assets/mirror.webp" width="96" height="64" />
+                <h4>Smart Mirror</h4>
+                <span>Computer vision</span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18M12 3v18" /></svg
+              ></a>
+            </article>
+          </div>
+          <a
+            href="https://github.com/ZeusTucZ?tab=repositories"
+            class="all-code"
+            target="_blank"
+            rel="noopener"
+            ><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.57.1.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.17a11 11 0 015.75 0c2.2-1.48 3.16-1.17 3.16-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.42-2.69 5.39-5.25 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0012 .7Z"
+              />
+            </svg>
+            All public repositories
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </section>
+        <section id="experience" class="split">
+          <h2>Experience<span>.</span></h2>
+          <div>
+            <article>
+              <small>Starting January 2027</small>
+              <h3>Clarios</h3>
+              <p>Incoming AI Engineer Intern</p>
+            </article>
+            <article>
+              <small>Sep 2026 – Present</small>
+              <h3>VantTec Autonomous Systems</h3>
+              <p>
+                I test indoor drone navigation in PX4 and Gazebo. My current work involves integrating YOLO to
+                count objects inside a dark enclosure.
+              </p>
+              <a href="#project-autonomous-drone-navigation"
+                >See my camera-guided flight project
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+              ></a>
+            </article>
+            <article>
+              <small>Aug 2025 – Jun 2026</small>
+              <h3>Elyos Racing Team</h3>
+              <p>
+                I built a physics simulator and led energy strategy for Shell Eco-marathon Americas. Our team
+                placed sixth in 2026. Track tests showed an 11% efficiency gain after we adjusted our
+                strategy.
+              </p>
+              <a href="#project-vehicle-telemetry-dashboard"
+                >Explore race telemetry
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M3 12h18m-7-7 7 7-7 7" /></svg
+              ></a>
+            </article>
+          </div>
+        </section>
+        <section id="about" class="split">
+          <h2>About me<span>.</span></h2>
+          <div>
+            <p class="statement">
+              I like to see what happens after the code runs. Did the drone line up? How long did a driver
+              wait? Could our car coast a little farther?
+            </p>
+            <article>
+              <small>Education</small>
+              <h3>Tecnológico de Monterrey</h3>
+              <p>B.S. in Computer Science and Technologies<br />Expected June 2028 · GPA 95/100</p>
+            </article>
+            <article id="skills">
+              <h3>Technical skills</h3>
+              <dl>
+                <dt>Languages</dt>
+                <dd>Python, C++, Swift, JavaScript, TypeScript, SQL</dd>
+                <dt>Web & mobile</dt>
+                <dd>React, SwiftUI, FastAPI, Flask, Express.js, REST APIs, WebSockets</dd>
+                <dt>AI & robotics</dt>
+                <dd>OpenCV, YOLO, PX4, Gazebo, Whisper, Ollama, ChromaDB</dd>
+                <dt>Data & tools</dt>
+                <dd>PostgreSQL, SQL Server, MongoDB, Git, Linux, Docker, automated testing</dd>
+              </dl>
+            </article>
+            <article id="credentials">
+              <h3>Awards & certifications</h3>
+              <a
+                href="https://drive.google.com/file/d/1Uo6PxW_tF16aJmc5TvvSlPt9WQb-I_m7/view?usp=sharing"
+                class=""
+                target="_blank"
+                rel="noopener"
+                >1st place, Physical Prototype category · Expo Ingenierías
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a
+                href="https://drive.google.com/file/d/1KhPYm1C0T-40S-9WdeZvzZkT_pG76oo2/view?usp=sharing"
+                class=""
+                target="_blank"
+                rel="noopener"
+                >6th place, Shell Eco-marathon Americas · Shell Eco-marathon
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a
+                href="https://drive.google.com/file/d/108MJNYTEdnUXAzgJKHvCWzTOx-4BJ33V/view?usp=sharing"
+                class=""
+                target="_blank"
+                rel="noopener"
+                >OCI Foundations Associate · Oracle
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a
+                href="https://drive.google.com/file/d/1NszRxV8fscqQDoagyQuRi-gxA6I3L1x_/view?usp=sharing"
+                class=""
+                target="_blank"
+                rel="noopener"
+                >OCI AI Foundations Associate · Oracle
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a
+                href="https://www.udemy.com/certificate/UC-e7d39414-74b3-46c6-b8b1-64b29e95e29d/"
+                class=""
+                target="_blank"
+                rel="noopener"
+                >Data Structures · Zero To Mastery · Udemy
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </article>
+          </div>
+        </section>
+      </div>
+      <footer id="contact">
+        <div class="wrap">
+          <small>Contact · Monterrey, Mexico</small>
+          <h2>Get in touch<span>.</span></h2>
+          <div class="mail">
+            <a href="mailto:lorenzo.orrante@icloud.com">lorenzo.orrante@icloud.com</a
+            ><button aria-label="Copy email">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M8 8h12v13H8zM4 16V3h12" />
+              </svg></button
+            ><span role="status"></span>
+          </div>
+          <div class="links">
+            <a href="https://github.com/ZeusTucZ" class="" target="_blank" rel="noopener"
+              >GitHub
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a href="https://www.linkedin.com/in/lorenzo-orrante/" class="" target="_blank" rel="noopener"
+              >LinkedIn
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a href="/assets/resume.pdf?v=d056efa8e656" download="Lorenzo-Orrante.pdf"
+              >Download résumé
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg
+            ></a>
+          </div>
+          <div class="foot">
+            <a href="#top" aria-label="Lorenzo Orrante home" class="logo"
+              ><svg viewBox="0 0 56 34" fill="none" aria-hidden="true">
+                <g transform="translate(8 2) skewX(-14)">
+                  <path fill="currentColor" d="M0 0h8v22h11v8H0z" />
+                  <rect x="22" y="4" width="18" height="22" rx="9" stroke="currentColor" stroke-width="8" />
+                </g>
+                <circle cx="51" cy="28" r="4" fill="#ff571d" /></svg
+            ></a>
+            <span>© 2026 Lorenzo Orrante</span><a href="#top">Back to top ↑</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <dialog aria-labelledby="case-name">
+      <div class="bar">
+        <button id="share">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M8 8h12v13H8zM4 16V3h12" />
+          </svg>
+          <span aria-live="polite">Copy link</span></button
+        ><button id="close" aria-label="Close project">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M5 5l14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <div id="detail"></div>
+    </dialog>
+    <template id="project-adaptive-traffic-signals">
+      <div class="casehead">
+        <small>Team project · Dec 2026</small>
+        <h2 id="case-name">Adaptive Traffic Signals</h2>
+        <p>
+          At a busy intersection in Monterrey, how should four traffic lights share 84 seconds of green time?
+        </p>
+        <div class="links">
+          <a
+            href="https://zeustucz.github.io/adaptive-traffic-signal-optimization/"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Live demo
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization/blob/main/data/benchmarks.csv"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Benchmarks
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/ZeusTucZ/adaptive-traffic-signal-optimization/blob/main/traffic/controllers.py"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Controllers
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab signal" data-lab="signal"></div>
+      <div class="casebody">
+        <p class="note">
+          The animation illustrates signal timing. The mean waits come from our simulation of three peak hours
+          in Monterrey.
+        </p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>NumPy</li>
+          <li>JavaScript</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I compared a fixed schedule, proportional allocation and a hill-climbing search with my team. We
+          replayed 5,783 recorded arrivals across three peak hours. Hill climbing moved one second of green
+          time between phases at each step.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Traffic counts → timing policy → queue simulation → browser replay</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          With demand known in advance, greedy allocation cut mean simulated wait from 103.75 to 41.09 seconds
+          per arrival. Using the previous 15 minutes of demand raised the wait to 78.32 seconds.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          The controller’s information mattered as much as the algorithm. I’d test a forecast against the
+          lagged policy before considering a field trial.
+        </p>
+      </div></template
+    ><template id="project-shark-tank">
+      <div class="casehead">
+        <small>Team lead · Nov 2026</small>
+        <h2 id="case-name">Shark Tank Simulator</h2>
+        <p>Practice a startup pitch with three AI judges who can ask questions, negotiate and walk away.</p>
+        <div class="links">
+          <a
+            href="https://github.com/ZeusTucZ/shark-tank-multiagent#demo"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Watch demo
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a href="https://github.com/ZeusTucZ/shark-tank-multiagent" class="" target="_blank" rel="noopener"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/ZeusTucZ/shark-tank-multiagent#system-architecture"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Architecture
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab pitch" data-lab="pitch"></div>
+      <div class="casebody">
+        <p class="note"></p>
+        <ul class="tags">
+          <li>Unity</li>
+          <li>C#</li>
+          <li>FastAPI</li>
+          <li>Azure OpenAI</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I led a five-person team in an Endava challenge. We connected a Unity studio to four AI agents
+          through FastAPI. Each judge focuses on a different investment risk. The entrepreneur agent drafts
+          replies that the player can edit.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Unity studio → FastAPI → four agent processes → Azure OpenAI</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          Our 3-minute, 51-second walkthrough shows two outcomes for the same startup. One pitch ends without
+          funding. The other leads to an accepted counteroffer.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          Separating the judges’ roles made their questions easier to interpret. Keeping the player in control
+          of replies made the negotiation their own.
+        </p>
+      </div></template
+    ><template id="project-caritas">
+      <div class="casehead">
+        <small>iOS & API developer · Sep – Oct 2026</small>
+        <h2 id="case-name">Cáritas de Monterrey</h2>
+        <p>Help fundraisers follow a donation from the first phone call to a scheduled pickup.</p>
+        <div class="links">
+          <a
+            href="https://github.com/CaritasProject/IOS-Project-Caritas#demo"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Watch demo
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/CaritasProject/IOS-Project-Caritas"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >iPad & API
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/CaritasProject/Caritas-Telefonista-Recolector"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >iPhone
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/CaritasProject/IOS-Project-Caritas#system-architecture"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Architecture
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab donor" data-lab="donor"></div>
+      <div class="casebody">
+        <p class="note">Actual prototype screens from our demo with fictional donor data.</p>
+        <ul class="tags">
+          <li>SwiftUI</li>
+          <li>Flask</li>
+          <li>SQL Server</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I built the iPad donor directory and iPhone call form, including risk filters and payment history. I
+          restricted call registration to authorized operators and put both database writes inside one
+          transaction.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>SwiftUI apps → authenticated Flask endpoints → SQL Server</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          I wrote nine automated tests with mocked database connections to check authorization, input
+          validation and rollback. If either write fails, the call and pledge roll back together.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          A form can look complete while leaving two records out of sync. I moved that consistency check into
+          the database transaction.
+        </p>
+      </div></template
+    ><template id="project-autonomous-drone-navigation">
+      <div class="casehead">
+        <small>Computer vision · 2026</small>
+        <h2 id="case-name">Autonomous Drone Navigation</h2>
+        <p>How can a drone line up with a one-meter gate using only its onboard camera?</p>
+        <div class="links">
+          <a href="https://github.com/ZeusTucZ/reto-tello-gates" class="" target="_blank" rel="noopener"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://github.com/ZeusTucZ/reto-tello-gates#flujo-general"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Flight logic
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab drone" data-lab="drone"></div>
+      <div class="casebody">
+        <p class="note"></p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>OpenCV</li>
+          <li>djitellopy</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I built a control loop for a DJI Tello. It isolates the blue frame by color, filters candidates by
+          shape and translates the offset from image center into movement commands. A state machine checks
+          alignment before advancing.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Camera → HSV mask → frame geometry → proportional control</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          The prototype accepts three input sources. I can replay a recorded flight or test with a webcam
+          before using the drone. Losing sight of the frame does not prove the aircraft crossed it.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          For a reliable crossing estimate, I would add a separate distance or position measurement. Image
+          alignment alone answers a narrower question.
+        </p>
+      </div></template
+    ><template id="project-vehicle-telemetry-dashboard">
+      <div class="casehead">
+        <small>Telemetry & strategy · 2025 – 2026</small>
+        <h2 id="case-name">Elyos Racing</h2>
+        <p>Give the pit team a live view of the car and a way to compare energy use across laps.</p>
+        <div class="links">
+          <a href="assets/projects/telemetry-dashboard.jpg" class="" target="_blank" rel="noopener"
+            >Dashboard image
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://drive.google.com/file/d/1KhPYm1C0T-40S-9WdeZvzZkT_pG76oo2/view?usp=sharing"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Race result
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab elyos" data-lab="elyos"></div>
+      <div class="casebody">
+        <p class="note"></p>
+        <ul class="tags">
+          <li>React</li>
+          <li>Socket.IO</li>
+          <li>Express</li>
+          <li>PostgreSQL</li>
+          <li>Python</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I built and deployed a telemetry dashboard. I validated incoming readings, stored them in PostgreSQL
+          and streamed updates to React. Separately, I modeled energy use in Python with the mechanical and
+          electronics teams.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Vehicle readings → Express → Socket.IO + PostgreSQL → React</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          I measured under 50 ms of communication latency across 100 validated data points. After the team
+          adjusted its race strategy, track tests showed an 11% improvement in energy efficiency.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          The dashboard and model answered different questions. The model suggested when to coast, and track
+          measurements let us check the assumptions behind it.
+        </p>
+      </div></template
+    ><template id="project-lux-local-ai-meeting-assistant">
+      <div class="casehead">
+        <small>Developer · May 2026</small>
+        <h2 id="case-name">Lux</h2>
+        <p>
+          Ask a question about a meeting without sending the recording or transcript to an external AI
+          service.
+        </p>
+        <div class="links">
+          <a href="https://github.com/ZeusTucZ/Guadalahacks-2026" class="" target="_blank" rel="noopener"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab lux" data-lab="lux"></div>
+      <div class="casebody">
+        <p class="note"></p>
+        <ul class="tags">
+          <li>Whisper</li>
+          <li>Ollama</li>
+          <li>ChromaDB</li>
+          <li>FastAPI</li>
+          <li>React</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I built a local assistant that transcribes speech with Whisper. ChromaDB retrieves matching passages
+          for each question. FastAPI streams the local model’s answer to React.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Whisper → transcript segments → ChromaDB → Ollama → React</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          Retrieving relevant passages reduced input token usage by 30%. The recording, vector index and
+          language model stay on the same machine.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          A shorter prompt helps only if the retrieval step keeps the evidence the answer needs. Showing the
+          selected passage makes that easy to check.
+        </p>
+      </div></template
+    ><template id="project-agent-eval">
+      <div class="casehead">
+        <small>Independent project · 2026</small>
+        <h2 id="case-name">agent-eval</h2>
+        <p>When an agent gets the answer right, did its tools work on the first try?</p>
+        <div class="links">
+          <a href="https://zeustucz.github.io/agent-eval/results/" class="" target="_blank" rel="noopener"
+            >Run results
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a href="https://github.com/ZeusTucZ/agent-eval" class="" target="_blank" rel="noopener"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a href="https://zeustucz.github.io/agent-eval/" class="" target="_blank" rel="noopener"
+            >Documentation
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab eval" data-lab="eval"></div>
+      <div class="casebody">
+        <p class="note">
+          Each square represents one trial. Squares are grouped by outcome, independent of run order.
+        </p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>SQLite</li>
+          <li>Groq</li>
+          <li>Gemini</li>
+          <li>Ollama</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I built a harness that records model and tool calls, retries, latency and cost. I separated scoring
+          from execution so I could fix an evaluation rule and rescore stored traces without paying for
+          another model run.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Dataset → repeated trials → SQLite traces → independent scorers</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          In one Groq run, all 48 trials passed. Tool execution ran without error in 93.8% of trials. The 95th
+          percentile latency was 57,768 ms with waits and 1,572 ms without them.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          A perfect answer score can hide an unreliable experience. Separating wait time from execution helped
+          me see where the delay came from.
+        </p>
+      </div></template
+    ><template id="project-smart-mirror">
+      <div class="casehead">
+        <small>Developer · Dec 2025</small>
+        <h2 id="case-name">Smart Mirror</h2>
+        <p>Personalize a mirror by voice and face while keeping biometric data on the local network.</p>
+        <div class="links">
+          <a href="https://github.com/danihdz11/Smart-Mirror" class="" target="_blank" rel="noopener"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            href="https://drive.google.com/file/d/1Uo6PxW_tF16aJmc5TvvSlPt9WQb-I_m7/view?usp=sharing"
+            class=""
+            target="_blank"
+            rel="noopener"
+            >Award
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+      </div>
+      <div class="lab mirror" data-lab="mirror"></div>
+      <div class="casebody">
+        <p class="note"></p>
+        <ul class="tags">
+          <li>Python</li>
+          <li>OpenCV</li>
+          <li>JavaScript</li>
+          <li>MongoDB</li>
+        </ul>
+        <h3>My contribution</h3>
+        <p>
+          I helped build a hands-free mirror with on-device facial recognition. We processed camera frames
+          locally and used voice commands to control the display.
+        </p>
+        <div class="flow">
+          <small>Architecture</small>
+          <p>Camera → local recognition → personalized display + voice controls</p>
+        </div>
+        <h3>Results</h3>
+        <p>
+          Our team won first place in the physical prototype category at Expo Ingenierías, competing with more
+          than 12 teams.
+        </p>
+        <h3>What I learned</h3>
+        <p>
+          Choosing where inference runs determines what leaves the device. Local recognition gave us a clear
+          privacy boundary for face data.
+        </p>
+      </div></template
+    >
+  </body>
+</html>

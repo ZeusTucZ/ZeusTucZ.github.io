@@ -1,140 +1,151 @@
-'use strict';
-const $ = sel => document.querySelector(sel);
-const cards = [...document.querySelectorAll('.card')];
-const theme=$('#theme');
-theme.setAttribute('aria-pressed',String(document.documentElement.classList.contains('night')));
-theme.onclick=()=>{
-  const dark=document.documentElement.classList.toggle('night');
-  theme.setAttribute('aria-pressed',String(dark));
-  try{localStorage.setItem('theme',dark?'dark':'light')}catch{}
-};
-const menu = $('#menu');
-function toggleMenu(open){
-  $('#nav').classList.toggle('open',open);
-  menu.setAttribute('aria-expanded',String(open));
+import { setup } from "./labs.js";
+const $ = (s) => document.querySelector(s);
+const header = $("header"),
+  menu = $("#menu"),
+  theme = $("#theme"),
+  dialog = $("dialog"),
+  detail = $("#detail");
+const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+function reveal(element) {
+  if (!reduced.matches)
+    element.animate(
+      [
+        { opacity: 0.12, transform: "translateY(12px)" },
+        { opacity: 1, transform: "none" },
+      ],
+      { duration: 360, easing: "cubic-bezier(.15,.7,.32,1)" },
+    );
 }
-menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true');
-document.addEventListener('click',event=>{
-  if(!menu.contains(event.target)) toggleMenu(false);
+function dock() {
+  header.classList.toggle("docked", scrollY > 14);
+}
+dock();
+window.addEventListener("scroll", dock, { passive: true });
+function expand(open) {
+  menu.setAttribute("aria-expanded", open);
+  header.classList.toggle("open", open);
+}
+menu.onclick = () => expand(!header.classList.contains("open"));
+document.addEventListener("click", (e) => {
+  if (!menu.contains(e.target)) expand(false);
 });
-document.addEventListener('keydown',event=>{
-  if(event.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){
-    toggleMenu(false);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && header.classList.contains("open")) {
+    expand(false);
     menu.focus();
   }
 });
-
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-function reveal(el){
-  if(!reduced.matches) el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:310,easing:'ease-out'});
-}
-const filters = document.querySelectorAll('.filters button');
-filters.forEach(btn=>btn.onclick=()=>{
-  filters.forEach(other=>other.setAttribute('aria-pressed',String(btn===other)));
-  const label = btn.textContent;
-  $('.more').hidden = label!=='All';
-  cards.forEach(card=>{
-    card.hidden = label!=='All' && !card.dataset.group.split(' ').includes(label);
-    if(!card.hidden) reveal(card);
-  });
-  $('#work sup').textContent = String(cards.filter(card=>!card.hidden).length).padStart(2,'0');
+theme.setAttribute("aria-pressed", document.documentElement.classList.contains("night"));
+theme.onclick = () => {
+  const dark = document.documentElement.classList.toggle("night");
+  theme.setAttribute("aria-pressed", dark);
+  try {
+    localStorage.setItem("theme", dark ? "dark" : "light");
+  } catch {}
+};
+const format = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/Monterrey",
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: true,
 });
-
-// Reuse the card artwork, titles and canonical fragments in the gallery.
-const slides = [$('.card.drone'), ...cards.filter(item=>!item.matches('.drone'))];
-let index = 0;
-const illustration = $('#illustration');
-const caption = $('#caption');
-function changeSlide(step){
-  index = (index+step+slides.length)%slides.length;
-  const card = slides[index];
-  const title = card.querySelector('h3 a');
-  caption.href = illustration.href = title.hash;
-  caption.querySelector('span').textContent = 'Fig. 0'+(index+1);
-  caption.childNodes[1].textContent = ' '+title.textContent.trim()+' ';
-  illustration.setAttribute('aria-label','View '+title.textContent.trim());
-  const img = card.querySelector('img').cloneNode();
-  img.loading = 'eager';
-  img.alt = title.textContent.trim()+' illustration';
-  illustration.replaceChildren(img);
-  reveal(img);
+function clock() {
+  $("time").textContent = format.format(new Date());
 }
-$('#prev').onclick = ()=>changeSlide(-1);
-$('#next').onclick = ()=>changeSlide(1);
-let swipe;
-illustration.addEventListener('touchstart',e=>swipe=e.touches[0],{passive:true});
-illustration.addEventListener('touchend',e=>{
-  if(!swipe) return;
-  const dx=e.changedTouches[0].clientX-swipe.clientX;
-  const dy=e.changedTouches[0].clientY-swipe.clientY;
-  if(Math.abs(dx)>55 && Math.abs(dy)<40) changeSlide(dx>0?-1:1);
-  swipe=null;
-});
+clock();
+setInterval(clock, 15000);
 
-// Seconds per arrival, from the Signal Lab benchmark table.
-const policies = [
-  ['Fixed',[103.75,34.54,156.19,113.72]],
-  ['Greedy',[41.09,34.56,38.33,49.37]],
-  ['Hill climbing',[47.70,33.95,37.17,69.65]],
-  ['Lagged greedy',[78.32,34.62,105.40,90.39]]
-];
-function updateChart(){
-  const period=$('#period').selectedIndex;
-  const bars=policies.map(([label,values])=>{
-    const row=document.createElement('div');
-    row.innerHTML='<span>'+label+'</span><strong>'+values[period].toFixed(2)+' s</strong><i></i>';
-    row.lastChild.style.width=(values[period]/160*100)+'%';
-    return row;
-  });
-  $('#bars').replaceChildren(...bars);
-}
+const views = document.querySelectorAll("[data-view]");
+views.forEach(
+  (button) =>
+    (button.onclick = () => {
+      views.forEach((other) => other.setAttribute("aria-pressed", button === other));
+      const all = button.dataset.view === "all";
+      $("#work").classList.toggle("show-all", all);
+      reveal(all ? $(".index") : $(".features"));
+    }),
+);
+const lazy = new IntersectionObserver(
+  (entries) => {
+    for (const entry of entries)
+      if (entry.isIntersecting) {
+        setup(entry.target);
+        lazy.unobserve(entry.target);
+      }
+  },
+  { rootMargin: "400px" },
+);
+document.querySelectorAll(".feature").forEach((el) => lazy.observe(el));
 
-const dialog = $('dialog');
-const detail = $('#detail');
-function showProject(){
+let cleanup, trigger;
+function project() {
   const template = document.getElementById(location.hash.slice(1));
-  if(!(template instanceof HTMLTemplateElement)){
-    dialog.close();
+  if (!(template instanceof HTMLTemplateElement)) {
+    if (dialog.open) dialog.close();
     return;
   }
+  cleanup?.();
   detail.replaceChildren(template.content.cloneNode(true));
-  if(!dialog.open) dialog.showModal();
-  dialog.scrollTop=0;
-  if($('#period')){
-    $('#period').onchange=updateChart;
-    updateChart();
-  }
+  cleanup = setup(detail);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  $("#close").focus({ preventScroll: true });
   reveal(detail);
 }
-document.addEventListener('click',event=>{
-  const a=event.target.closest('a[href^="#project-"]');
-  if(!a || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href^="#project-"]');
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  history.pushState({project:true},'',a.hash);
-  showProject();
+  trigger = link;
+  history.pushState({ study: true }, "", link.hash);
+  project();
 });
-function dismiss(){
-  if(history.state?.project) history.back();
+function close() {
+  if (history.state?.study) history.back();
   else {
-    history.replaceState(null,'',location.pathname+location.search);
+    history.replaceState(null, "", location.pathname + location.search);
     dialog.close();
   }
 }
-$('#close').onclick=dismiss;
-dialog.oncancel=e=>{e.preventDefault();dismiss()};
-dialog.onclick=e=>{if(e.target===dialog) dismiss()};
-window.addEventListener('hashchange',showProject);
-showProject();
-
-async function copyText(text,output){
-  const original = output.innerHTML;
-  try{
+$("#close").onclick = close;
+dialog.oncancel = (e) => {
+  e.preventDefault();
+  close();
+};
+dialog.onclick = (e) => {
+  if (e.target === dialog) close();
+};
+dialog.onclose = () => {
+  cleanup?.();
+  cleanup = null;
+  detail.replaceChildren();
+  trigger?.focus({ preventScroll: true });
+  trigger = null;
+};
+window.addEventListener("hashchange", project);
+project();
+async function copy(text, output) {
+  const previous = output.dataset.default ?? output.textContent;
+  output.dataset.default = previous;
+  try {
     await navigator.clipboard.writeText(text);
-    output.textContent='Copied!';
-    setTimeout(()=>output.innerHTML=original,1600);
+    output.textContent = "Copied";
+    setTimeout(() => (output.textContent = previous), 1800);
   } catch {
-    window.prompt('Copy this text',text);
+    window.prompt("Copy this text", text);
   }
 }
-$('#copy').onclick=()=>copyText($('.email a').textContent,$('.email small'));
-$('#share').onclick=()=>copyText(location.href,$('#share'));
+$(".mail button").onclick = () => copy($(".mail a").textContent, $(".mail span"));
+$("#share").onclick = () => copy(location.href, $("#share span"));
+
+const craft = $(".craft");
+if (!navigator.connection?.saveData) {
+  const load = new IntersectionObserver((entries) => {
+    if (!entries.some((e) => e.isIntersecting)) return;
+    load.disconnect();
+    import("./aircraft.js?v=flight1")
+      .then(({ mount }) => mount(craft))
+      .catch(() => craft.classList.remove("active"));
+  });
+  load.observe(craft);
+}
